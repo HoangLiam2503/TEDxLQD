@@ -3,9 +3,9 @@
 ## Triggered emails (via Google Apps Script / GmailApp)
 
 ### Order confirmation
-- **From:** TEDxLe Quy Don HS Binh Dinh `<tedxlequydongialai@gmail.com>`
-- **Display name:** TEDxLe Quy Don HS Binh Dinh
-- **Subject:** Xác nhận đặt vé — TEDxLe Quy Don HS Binh Dinh 2026
+- **From:** TEDx Quy Nhon Youth `<tedxlequydongialai@gmail.com>`
+- **Display name:** TEDx Quy Nhon Youth
+- **Subject:** Xác nhận đặt vé — TEDx Quy Nhon Youth 2026
 - **Tone:** Warm + professional. Second person "bạn."
 
 ### Key data in confirmation email

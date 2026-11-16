@@ -1,4 +1,4 @@
-# Design System — TEDxLe Quy Don Gia Lai Youth — "Nét"
+# Design System — TEDx Quy Nhon Youth — "Nét"
 
 > Extracted from `index.html` :root tokens. This is the source of truth for all visual decisions.
 > Update this file whenever tokens change in CSS.
@@ -63,7 +63,7 @@ UnifrakturMaguntia, Jacquard 24 and Bodoni Moda have none — diacritics would f
 | Kicker, nav links, buttons, names, captions | 15–23px | Playfair italic 400 |
 | Meta labels / roles | 10–12px, `.14–.32em`, uppercase | Be Vietnam Pro 500 |
 | Body | 16px / 1.7 | Be Vietnam Pro, `--soft` |
-| Lockup | TEDx 800 red · "Le Quy Don Gia Lai" 300 · "Youth" 700 | Be Vietnam Pro |
+| Lockup | TEDx 800 red · "Quy Nhon" 300 · "Youth" 700 | Be Vietnam Pro |
 
 ---
 

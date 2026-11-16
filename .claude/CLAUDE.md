@@ -14,7 +14,7 @@
 ## 2. PROJECT CONTEXT
 
 ```
-- Name:            TEDxLe Quy Don Gia Lai Youth — identity "Nét" (key visual: images/Theme.jpg)
+- Name:            TEDx Quy Nhon Youth — identity "Nét" (key visual: images/Theme.jpg)
 - Type:            Single-page organisation site (past season "Mã", 28.06.2026, is over)
 - Stack:           Plain HTML + CSS + vanilla JS (single file: index.html)
 - Target audience: Students, local community, Gia Lai province
@@ -77,7 +77,8 @@ cp screenshots/current.png refs/target-desktop.png  # promote to reference
 ## 6. CHANGELOG
 
 ```
-- 2026-10-17: Rebrand to "Nét" (TEDxLe Quy Don Gia Lai Youth): core team + recap Mã, removed ticketing (Lam).
+- 2026-11-15: Organisation renamed "TEDx Quy Nhon Youth" (images/Theme.jpg + og-image.jpg still show the old name baked in) (Lam).
+- 2026-10-17: Rebrand to "Nét" (TEDx Quy Nhon Youth): core team + recap Mã, removed ticketing (Lam).
 - 2026-10-16: Redesign to Iris Folio "Dusk" (light + dark), removed shader/cursor (Lam).
 - 2026-04-12: Split rules into .claude/rules/ component files (Lam).
 - 2026-04-07: Rewrote around screenshot-driven loop as primary workflow (Lam).

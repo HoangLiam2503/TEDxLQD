@@ -1,7 +1,7 @@
 # Homepage Copy — Drop-in Variants
 
 ## Hero badge
-`TEDxLe Quy Don HS Binh Dinh · 2026`
+`TEDx Quy Nhon Youth · 2026`
 
 ## Hero title
 `Mã`
@@ -10,7 +10,7 @@
 `"Ideas worth spreading."`
 
 ## Hero description (current)
-Cùng lắng nghe, kết nối và lan tỏa cảm hứng tại TEDxLe Quy Don HS Binh Dinh 2026.
+Cùng lắng nghe, kết nối và lan tỏa cảm hứng tại TEDx Quy Nhon Youth 2026.
 
 ## Hero description (alt — shorter)
 Lắng nghe. Kết nối. Lan tỏa.
@@ -21,10 +21,10 @@ Lắng nghe. Kết nối. Lan tỏa.
 - Giờ mở cửa: `17:00`
 
 ## Ticker text
-`✦ TEDxLe Quy Don HS Binh Dinh ✦ 28 tháng 6, 2026 ✦ Gia Lai, Việt Nam ✦ Mã ✦ Ideas Worth Spreading`
+`✦ TEDx Quy Nhon Youth ✦ 28 tháng 6, 2026 ✦ Gia Lai, Việt Nam ✦ Mã ✦ Ideas Worth Spreading`
 
 ## About section heading
-`TEDxLe Quy Don HS Binh Dinh là gì?`
+`TEDx Quy Nhon Youth là gì?`
 
 ## Stats
 - `8` Speakers

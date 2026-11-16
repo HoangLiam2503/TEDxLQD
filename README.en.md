@@ -1,8 +1,8 @@
-# TEDxLe Quy Don HS Binh Dinh — *Mã*
+# TEDx Quy Nhon Youth — *Mã*
 
 **Live:** <https://tedxlequydon.org/>
 
-Single-page landing site for **TEDxLe Quy Don HS Binh Dinh 2026 — theme "Mã"**,
+Single-page landing site for **TEDx Quy Nhon Youth 2026 — theme "Mã"**,
 held **June 28, 2026** in Quy Nhon, Vietnam.
 
 The page covers event information (speakers, schedule, FAQ) and the ticket registration flow.

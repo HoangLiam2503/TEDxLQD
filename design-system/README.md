@@ -1,4 +1,4 @@
-# TEDxLe Quy Don HS Binh Dinh — Design System
+# TEDx Quy Nhon Youth — Design System
 
 Extracted from the live site at **tedxlequydon.org** on 2026-05-17.
 

@@ -1,10 +1,10 @@
-# TEDxLe Quy Don HS Binh Dinh — *Mã*
+# TEDx Quy Nhon Youth — *Mã*
 
 > 🇬🇧 [Read this in English](README.en.md)
 
 **Live:** <https://tedxlequydon.org/>
 
-Landing page một trang cho sự kiện **TEDxLe Quy Don HS Binh Dinh 2026 — chủ đề "Mã"**,
+Landing page một trang cho sự kiện **TEDx Quy Nhon Youth 2026 — chủ đề "Mã"**,
 ngày **28/06/2026** tại Quy Nhơn.
 
 Trang cung cấp thông tin sự kiện (diễn giả, lịch trình, FAQ) và luồng đăng ký vé.

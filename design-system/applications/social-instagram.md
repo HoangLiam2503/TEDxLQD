@@ -26,7 +26,7 @@
 ### Event countdown
 - Dark canvas
 - Large Fraunces number (days remaining)
-- "TEDxLe Quy Don HS Binh Dinh · 28.06.2026" small label
+- "TEDx Quy Nhon Youth · 28.06.2026" small label
 
 ### Quote card
 - Playfair Display italic for the quote

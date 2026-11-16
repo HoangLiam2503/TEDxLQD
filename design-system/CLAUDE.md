@@ -1,4 +1,4 @@
-# CLAUDE.md — TEDxLe Quy Don HS Binh Dinh Design System
+# CLAUDE.md — TEDx Quy Nhon Youth Design System
 
 Load this file first whenever producing any asset for this brand.
 
@@ -24,7 +24,7 @@ Load this file first whenever producing any asset for this brand.
 6. `voice/examples.md` — do/don't pairs
 
 ## Brand data
-- Event: TEDxLe Quy Don HS Binh Dinh 2026
+- Event: TEDx Quy Nhon Youth 2026
 - Theme: Mã
 - Date: June 28, 2026 · Gia Lai, Vietnam
 - Ticket: 139,000 VND · 150+ attendees · 8 speakers

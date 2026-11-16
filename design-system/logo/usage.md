@@ -1,14 +1,14 @@
 # Logo Usage
 
 ## Official name
-**TEDxLe Quy Don HS Binh Dinh**
+**TEDx Quy Nhon Youth**
 
-Note: "Le Quy Don" is the transliteration of "Lê Quý Đôn" (no diacritics in the TEDx name per TED licensing convention).
+Note: the name is written without diacritics ("Quy Nhon" for "Quy Nhơn") per TED licensing convention.
 
 ## TEDx brand rules (non-negotiable)
 - "TED" must always appear in TED red (`#eb0028`) or white — never gray, never black
 - The lowercase "x" must immediately follow "TED" with no space
-- The event name follows "TEDx" — "TEDxLe Quy Don HS Binh Dinh"
+- The event name follows "TEDx" — "TEDx Quy Nhon Youth"
 - Do not alter proportions or recolor the TED portion
 
 ## Clearspace
