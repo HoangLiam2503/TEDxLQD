@@ -3,7 +3,7 @@
 ## Triggered emails (via Google Apps Script / GmailApp)
 
 ### Order confirmation
-- **From:** TEDx Quy Nhon Youth `<tedxlequydongialai@gmail.com>`
+- **From:** TEDx Quy Nhon Youth `<tedxquynhonyouth@gmail.com>`
 - **Display name:** TEDx Quy Nhon Youth
 - **Subject:** Xác nhận đặt vé — TEDx Quy Nhon Youth 2026
 - **Tone:** Warm + professional. Second person "bạn."
@@ -13,7 +13,7 @@
 - Mã đơn hàng (TEDX2026-XXXX)
 - Số lượng vé + tổng tiền
 - Ngày sự kiện: 28/06/2026 · Gia Lai
-- Contact: tedxlequydongialai@gmail.com
+- Contact: tedxquynhonyouth@gmail.com
 
 ## HTML email constraints
 - Inline CSS only (no `<style>` blocks for Gmail)
